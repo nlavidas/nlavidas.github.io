@@ -6,6 +6,10 @@ ORCID: https://orcid.org/0000-0002-3410-6626
 Google Scholar: https://scholar.google.com/citations?user=RH0edYcAAAAJ
 Scopus Author ID 38161774300: https://www.scopus.com/authid/detail.uri?authorId=38161774300
 Web of Science ResearcherID AAC-7466-2020: https://www.webofscience.com/wos/author/record/1934791
+ResearchGate: https://www.researchgate.net/profile/Nikolaos-Lavidas
+Academia.edu: https://en-uoa-gr.academia.edu/NIKOLAOSLAVIDAS
+OpenAlex: https://openalex.org/A5053277495
+GitHub: https://github.com/nlavidas
 Contact: nlavidas@enl.uoa.gr
 
 ## Pages

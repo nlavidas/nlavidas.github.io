@@ -9,6 +9,8 @@ Web of Science ResearcherID AAC-7466-2020: https://www.webofscience.com/wos/auth
 ResearchGate: https://www.researchgate.net/profile/Nikolaos-Lavidas
 Academia.edu: https://en-uoa-gr.academia.edu/NIKOLAOSLAVIDAS
 OpenAlex: https://openalex.org/A5053277495
+Semantic Scholar: https://www.semanticscholar.org/author/66988151
+Wikidata: https://www.wikidata.org/wiki/Q142260423
 GitHub: https://github.com/nlavidas
 Contact: nlavidas@enl.uoa.gr
 

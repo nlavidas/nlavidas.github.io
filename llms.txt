@@ -1,0 +1,133 @@
+# Nikolaos Lavidas
+
+> Nikolaos Lavidas (Νικόλαος Λαβίδας) is Professor of Diachronic Linguistics at the National and Kapodistrian University of Athens (Faculty of Philosophy, Department of English Language and Literature, Division of Language-Linguistics) and Director of the AthDGC Laboratory for Diachronic Linguistics and Language Change. His research covers language change, diachronic syntax, transitivity alternations, voice and argument structure in the history of Greek and English, Indo-European syntax, language contact and translation in the history of languages, and annotated historical corpora (treebanks) of Greek.
+
+ORCID: https://orcid.org/0000-0002-3410-6626
+Google Scholar: https://scholar.google.com/citations?user=RH0edYcAAAAJ
+Scopus Author ID 38161774300: https://www.scopus.com/authid/detail.uri?authorId=38161774300
+Web of Science ResearcherID AAC-7466-2020: https://www.webofscience.com/wos/author/record/1934791
+Contact: nlavidas@enl.uoa.gr
+
+## Pages
+
+- [Home](https://nlavidas.github.io/): profile, roles, books and edited volumes
+- [Publications](https://nlavidas.github.io/publications.html): 109 items, with DOI links where they exist
+
+## Open manuscripts
+
+- [On the relation between labilizations and neuter gender: Evidence from the Greek diachrony](https://nlavidas.github.io/papers/labilizations-neuter-gender-2014/): Karantzola, Eleni and Nikolaos Lavidas. 2014. On the relation between labilizations and neuter gender: Evidence from the Greek diachrony. Linguistics 52 (4), 1025-1059. https://doi.org/10.1515/ling-2014-0015
+- [The Greek Septuagint and language change at the syntax-semantics interface: From null to "pleonastic" object pronouns](https://nlavidas.github.io/papers/greek-septuagint-syntax-semantics-2015/): Lavidas, Nikolaos. 2015. The Greek Septuagint and language change at the syntax-semantics interface: From null to "pleonastic" object pronouns. In Chiara Gianollo, Agnes Jäger and Doris Penka (eds.), Language Change at the Syntax-Semantics Interface (Trends in Linguistics. Studies and Monographs 278), 153-182. Berlin and Boston: De Gruyter Mouton. https://doi.org/10.1515/9783110352306.153
+- [Unaccusativity and the diachrony of null and cognate objects in Greek](https://nlavidas.github.io/papers/unaccusativity-null-cognate-objects-2013/): Lavidas, Nikolaos. 2013. Unaccusativity and the diachrony of null and cognate objects in Greek. In Elly van Gelderen, Jóhanna Barðdal and Michela Cennamo (eds.), Argument Structure in Flux: The Naples-Capri Papers (Studies in Language Companion Series 131), 307-342. Amsterdam and Philadelphia: John Benjamins. https://doi.org/10.1075/slcs.131.12lav
+- [Cognate noun constructions in Early Modern English: The case of Tyndale's New Testament](https://nlavidas.github.io/papers/cognate-noun-constructions-tyndale-2018/): Lavidas, Nikolaos. 2018. Cognate noun constructions in Early Modern English: The case of Tyndale's New Testament. In Hubert Cuyckens, Hendrik De Smet, Liesbet Heyvaert and Charlotte Maekelberghe (eds.), Explorations in English Historical Syntax (Studies in Language Companion Series 198), 51-76. Amsterdam and Philadelphia: John Benjamins. https://doi.org/10.1075/slcs.198.03lav
+
+## Publications
+
+- The Future in Tertiary Education Is Now: Diachronic Corpus Analysis, AI-Assisted Parsing, and Data-Driven Learning in Higher Education. Advanced Education. Article, 2026. https://doi.org/10.20535/2410-8286.363020
+- Controlled AI Support in Literature Review Writing: Student Perceptions, Textual Features, and Ethical Awareness. Advanced Education. Article, 2026. https://doi.org/10.20535/2410-8286.368576
+- AthDGC: An Open, Versioned Parallel Treebank for Diachronic Greek. Digital Studies in Language and Literature. Article, 2026. https://doi.org/10.1515/dsll-2026-0053
+- Towards a Holistic Understanding of Language Contact in the Past. Berlin and Boston: De Gruyter. Edited volume, 2025. https://doi.org/10.1515/9783110989571
+- Introduction. Towards a Holistic Understanding of Language Contact in the Past. Chapter, 2025. https://doi.org/10.1515/9783110989571-001
+- Comparing Linguistic Diachronies: The Naxos Papers (Volume III). London: Bloomsbury. Edited volume, 2025. https://doi.org/10.5040/9781350516366
+- The Diachronic Development of Linguistic Complexity: Evidence from the Diachrony of Anticausatives in Greek. International Conference on Greek Linguistics. Conference paper, 2024. https://doi.org/10.18485/icgl.2024.15.2.ch18
+- Linguistic complexity and theories of language in diachrony. Simplicité et complexité des langues dans l’histoire des théories linguistiques. Chapter, 2023. https://doi.org/10.4000/132lk
+- Introduction. Internal and External Causes of Language Change. Chapter, 2023. https://doi.org/10.1007/978-3-031-30976-2_1
+- Internal and External Causes of Language Change: The Naxos Papers. Cham: Springer. Edited volume, 2023. https://doi.org/10.1007/978-3-031-30976-2
+- The Diachrony of Written Language Contact: A Contrastive Approach. Leiden and Boston: Brill. Book, 2022. https://doi.org/10.1163/9789004503564
+- Studying Language Change in the 21st Century: Theory and Methodologies. Leiden and Boston: Brill. Edited volume, 2022. https://doi.org/10.1163/9789004510579
+- Introduction. Studying Language Change in the 21st Century. Chapter, 2022. https://doi.org/10.1163/9789004510579_002
+- How Does Language Change (Not) Affect Translation? A Corpus-Based Study on Lexical Transfer in Renaissance English and Greek literary texts. Studying Language Change in the 21st Century. Chapter, 2022. https://doi.org/10.1163/9789004510579_014
+- Voice, Transitivity and Tense/Aspect: Directionality of Change in Indo-European (Evidence from Greek and Vedic). Reconstructing Syntax. Chapter, 2020
+- On historical language contact in English and its types: State of the art and new directions. Linguistics Vanguard. Article, 2020
+- Morphosyntactic isoglosses in Indo-European: An introduction. Poznan Studies in Contemporary Linguistics. Article, 2020. https://doi.org/10.1515/psicl-2020-0012
+- Language contact in the history of English. Linguistics Vanguard. Special issue (guest editor), 2020
+- Isoglosses and language change: Evidence of the rise and loss of isoglosses from a comparison of early Greek and early English. Poznan Studies in Contemporary Linguistics. Article, 2020. https://doi.org/10.1515/psicl-2020-0018
+- Introduction to thematic issue “Fragments or ellipsis or both? New challenges and new perspectives”. Acta Linguistica Hafniensia. Article, 2020. https://doi.org/10.1080/03740463.2020.1819008
+- Indo-European syntax [Ινδο-Ευρωπαϊκή σύνταξη]. Στο: Ν. Παντελίδης (Επιμ.), Ιστορία της Ελληνικής. Gutenberg. Chapter, 2020
+- Indo-European morphology [Ινδο-Ευρωπαϊκή μορφολογία]. Στο: Ν. Παντελίδης (Επιμ.), Ιστορία της Ελληνικής. Gutenberg. Chapter, 2020
+- Change from above in the history of English. Special issue (guest editor), 2020
+- Word order and closest-conjunct agreement in the Greek Septuagint: On the position of a biblical translation in the diachrony of a syntactic correlation. Questions and Answers in Linguistics. Article, 2019
+- Why do languages change and why does it matter? On the relationship between language change and variation and language teaching [Γιατί η γλώσσα αλλάζει και γιατί μας αφορά; Η σχέση της γλωσσικής αλλαγής και ποικιλίας με τη γλωσσική διδασκαλία]. Theory and Research in the Sciences of Education. Article, 2019
+- The hypothesis of change from above in the history of English: State of the art and perspectives. Studia Anglica Posnaniensia. Article, 2019. https://doi.org/10.2478/stap-2019-0012
+- Syntactic borrowability in a Sprachbund setting: Object clitics and definite articles in the West Thracian Greek (Evros) dialect. Chr. Tzitzilis & G. Papanastassiou (eds), Language contact in the Balkans and Asia Minor. Chapter, 2019
+- Postclassical Greek and Treebanks for a Diachronic Analysis. Rafiyenko, D. & I. Seržant (eds.), Contemporary Approaches to Postclassical Greek. Contemporary Approaches into Philology and Linguistics. Trends in Linguistics series. Chapter, 2019
+- Object Omission in Contact: Object Clitics and Definite Articles in the West Thracian Greek (Evros) Dialect. Journal of Language Contact. Article, 2019
+- 23rd International Symposium on Theoretical and Applied Linguistics (ISTAL 23). Selected Papers. Aristotle University of Thessaloniki. Edited proceedings, 2019
+- Reorganising voice in the history of Greek: Split complexity and prescriptivism. Studies in Language Companion Series. Chapter, 2018. https://doi.org/10.1075/slcs.203.07lav
+- Language change and early dictionaries of Modern Greek. Studies in Greek Lexicography. Chapter, 2018
+- Cognate noun constructions in Early Modern English: The case of Tyndale's New Testament. Explorations in English Historical Syntax. Chapter, 2018. https://doi.org/10.1075/slcs.198.03lav
+- Review of Verbal Periphrasis in Ancient Greek: Have-and Be-Constructions. By Klaas Bentein. Journal of Greek Linguistics. Review, 2017
+- Professor Christoforos Charalambakis: His contribution to the interdisciplinary approaches to Linguistics, society and education. Neograeca Bucurestiensia. Article, 2017
+- Case in diachrony: Or, why Greek is not English. In Eric Mathieu & Robert Truswell (eds), Micro-change and Macro-change in Diachronic Syntax. Chapter, 2017
+- Between passive and middle: Evidence from Greek and beyond. In Lars Hellan, Andrej Malchukov and Michela Cennamo (eds.), Contrastive Studies in Verbal Valency. Chapter, 2017
+- Development of transitivity in a language without/with object clitics: English vs Greek (A diachronic contrastive study). In Marina Mattheoudakis & Katerina Nicolaidis (eds.), Selected Papers from the 21st International Symposium on Theoretical and Applied Linguistics. Conference paper, 2016
+- Characteristics of the 16th century dialect of Corfu [Χαρακτηριστικά της Κερκυραϊκής του 16ου αιώνα]. Μελέτες για την ελληνική γλώσσα. Article, 2016
+- The Greek Septuagint and language change at the syntax-semantics interface: From null to "pleonastic" object pronouns. Language Change at the Syntax-Semantics Interface. Chapter, 2015. https://doi.org/10.1515/9783110352306.153
+- Teaching historical linguistics in departments of foreign languages in Greece [Η διδασκαλία της ιστορικής γλωσσολογίας σε Τμήματα ξενόγλωσσων Φιλολογιών στην Ελλάδα]. In Anthi Wiedenmayer, Ioannis Pagkalos and Andromachi Sapiridou (eds.), Proceedings of the Conference: Languages and Cultures in (Inter)action/Sprachen und Kulturen in (Inter)aktion. Conference paper, 2015
+- Reconstructing passive and voice in Proto-Indo-European. Proto-Indo-European Syntax and its Development. Benjamins Current Topics. Chapter, 2015
+- Proto-Indo-European Syntax and its Development. Benjamins Current Topics 75. Amsterdam and Philadelphia: John Benjamins. Edited volume, 2015. https://doi.org/10.1075/bct.75
+- Introduction. In Leonid Kulikov & Nikolaos Lavidas (eds.), Proto-Indo-European Syntax and its Development. Chapter, 2015
+- How does a basic word order become ungrammatical? SOV from Classical to Koine Greek. Studies in Greek Linguistics. Article, 2015
+- Typology of labile verbs: Focus on diachrony. Linguistics. Special issue (guest editor), 2014
+- Subjunctive (Morphology of). Encyclopedia of Ancient Greek Language and Linguistics. Encyclopedia entry, 2014
+- Optimality Theory and Greek. Encyclopedia of Ancient Greek Language and Linguistics. Encyclopedia entry, 2014
+- Optative. Encyclopedia of Ancient Greek Language and Linguistics. Encyclopedia entry, 2014
+- On the relation between labilizations and neuter gender: Evidence from the Greek diachrony. Linguistics 52 (4). Article, 2014. https://doi.org/10.1515/ling-2014-0015
+- Major Trends in Theoretical and Applied Linguistics: Selected Papers from the 20th ISTAL, volumes 1-3. De Gruyter Open (Versita). Edited volume, 2014
+- Introduction. Linguistics. Article, 2014. https://doi.org/10.1515/ling-2014-0010
+- Introduction. Major Trends in Theoretical and Applied Linguistics 1: Selected Papers from the 20th ISTAL. Chapter, 2014
+- Greek cognate datives: From modification to focus. In Kotzoglou, G., K. Nikolou, E. Karantzola, K. Frantzi, I. Galantomos, M. Georgalidou, V. Kourti-Kazoullis, Ch. Papadopoulou & E. Vlachou (eds.), 11th International Conference on Greek Linguistics. Conference paper, 2014
+- Government and Binding and Greek. Encyclopedia of Ancient Greek Language and Linguistics. Encyclopedia entry, 2014
+- Cognate arguments and the Transitivity Requirement in the history of English. Lingua Posnaniensis. Article, 2014
+- Change in partial number agreement in Greek: How and why to change your agreement in various ways. In L. Veselovská and M. Janebová (eds.), Complex Visibles Out There. Chapter, 2014
+- Unaccusativity and the diachrony of null and cognate objects in Greek. Argument Structure in Flux: The Naples-Capri Papers. Chapter, 2013. https://doi.org/10.1075/slcs.131.12lav
+- Stability and Change in Postverbal Subject Positions. Article, 2013
+- Review of French Anticausatives: A diachronic perspective. By Steffen Heidinger. Diachronica. Review, 2013
+- Reconstructing passive and voice in Proto-Indo-European. Journal of Historical Linguistics. Article, 2013
+- Preverbs in the history of Greek: On predicting and changing idiomatic vs. compositional readings. Conference paper, 2013
+- Null and cognate objects and changes in (in)transitivity: Evidence from the history of English. Acta Linguistica Hungarica. Article, 2013
+- From the guest editors. Journal of Historical Linguistics. Article, 2013. https://doi.org/10.1075/jhl.3.1.01kul
+- Cognate adverbials and Case in the history of Greek. Studies in Greek Linguistics. Article, 2013
+- Accusative. Encyclopedia of Ancient Greek Language and Linguistics. Encyclopedia entry, 2013
+- Passives in the history of Greek: Evidence for the role of the passive suffix. Folia Linguistica Historica. Article, 2012
+- On the verbal complements of aspectual verbs. Journal of Greek Linguistics. Article, 2012
+- Null vs. cognate objects and language contact: Evidence from Hellenistic Greek. Acta Linguistica Hafniensia. Article, 2012. https://doi.org/10.1080/03740463.2013.779079
+- Deponency in the Diachrony of Greek. Deponency and Morphological Mismatches. Chapter, 2012. https://doi.org/10.5871/bacad/9780197264102.003.0005
+- Active vs. nonactive Voice in the Greek diachrony: Real or apparent optionality in the use of Voice Morphology?. In Zoe Gavriilidou, Angeliki Efthymiou, Evangelia Thomadaki and Penelope Kambakis-Vougiouklis (eds.), Selected Papers of the 10th International Conference of Greek Linguistics (electronic publication and limited in-print publication). Conference paper, 2012
+- Selected Papers from the 19th International Symposium on Theoretical and Applied Linguistics. Edited proceedings, 2011
+- Introduction. Selected Papers from the 19th International Symposium on Theoretical and Applied Linguistics. Conference paper, 2011
+- The diachrony of labile verbs: Evidence from the history of English and Greek. Diachronic Typology of Voice and Valency-changing Categories. Amsterdam/Philadelphia: John Benjamins. Article, 2010
+- Diachronic aspects of transitivity alternations in Cypriot Greek. In Mark Janse, Brian Joseph, Pavlos Pavlou, Angella Ralli and Spyros Armostis (eds.), Studies in Modern Greek Dialects and Linguistic Theory. Chapter, 2010
+- Transitivity Alternations in Diachrony: Changes in Argument Structure and Voice Morphology. Book, 2009
+- Proceedings of the 4th Athens Postgraduate Conference on Linguistics, APC Working Papers in Linguistics 4. Edited proceedings, 2009
+- Deponents and non-finite constructions in Greek. In Claire Halpert, Jeremy Hartman & David Hill (eds.), MIT Working Papers in Linguistics. Chapter, 2009
+- Changes in English word order and the loss of VSO. In Anastasios Tsangalidis (ed.), Selected Papers from the 18th International Symposium on Theoretical and Applied Linguistics. Aristotle University of Thessaloniki. Conference paper, 2009
+- Causativity alternations in Greek as L2 [Μεταβιβαστικές εναλλαγές στην Ελληνική ως Γ2]. In Agathos, Thanassis et al. (eds.), 3rd International Conference on Teaching Modern Greek as a Foreign Language. Selected Papers. Conference paper, 2009
+- 3rd International Conference on Teaching Modern Greek as a Foreign Language. Selected Papers. Edited proceedings, 2009
+- New Perspectives in Greek Linguistics. In Honor of Prof. Gaberell Drachman and Prof. Angeliki Malikouti-Drachman for their contribution to the postgraduate studies in Linguistics in Greece. Other, 2008
+- Introduction. New Perspectives in Greek Linguistics. Chapter, 2008
+- Deponency, non-finiteness and Tense in Greek [Αποθετικότητα, μη παρεμφατικότητα και χρόνος στην Ελληνική]. In Georgios K. Giannakis, Mary Baltazani, Anastasios Tsangalidis & Georgios Xydopoulos (eds.), 8th International Conference on Greek Linguistics (Selected Papers) (electronic publication and limited in-print publication, University of Ioannina. Conference paper, 2008
+- Transitivity and voice in Cypriot Greek [Μεταβατικότητα και Φωνή στην Κυπριακή Ελληνική]. In Christina Basea-Bezantakou, Chrysoula Karantzi-Andreiomenou, Magdalini Konstantinidou and Stamatis Beis (eds.), Proceedings of the 5th International Conference on Dialectology, The Academy of Athens. Conference paper, 2007
+- The diachrony of the Greek anticausative morphology. In Artemis Alexiadou (ed), The Morpho-syntax of Modern Greek. Chapter, 2007
+- Remarks on the acquisition of argument structure in Greek as L2 [Παρατηρήσεις στην κατάκτηση της δομής ορισμάτων στη Νέα Ελληνική ως ξένη γλώσσα]. In Eleni Leontaridi et al. (eds.), Language in a Changing World. Conference paper, 2007
+- Proceedings of the 3rd Athens Postgraduate Conference on Linguistics, APC Working Papers in Linguistics 3. Edited proceedings, 2007
+- Mechanisms for the emergence of new transitivity alternations in the diachrony of Greek [Μηχανισμοί παραγωγής μεταβατικών εναλλαγών στη διαχρονία της ελληνικής]. Μελέτες για την ελληνική γλώσσα. Article, 2007
+- Impersonals in the diachrony of Greek. In Alexandra Galani and Giorgos Tsoulas (eds.), Proceedings of the 7th International Conference on Greek Linguistics, ICGL7 (Workshop on Voice Morphology), CD-Rom edition (also available on-line), University of York. Conference paper, 2007
+- Core transitive verbs: Synchronic criteria and diachronic remarks [Πυρηνικά μεταβατικά ρήματα: Συγχρονικά κριτήρια και διαχρονικές παρατηρήσεις]. Proceedings of the 3rd Athens Postgraduate Conference on Linguistics, APC Working Papers in Linguistics 3. National and Kapodistrian University of Athens. Conference paper, 2007
+- Changes in Verbal Transitivity [Μεταβολές στη μεταβατικότητα του ρήματος]. Thesis, 2007
+- Attitudes towards Greek as a foreign language and learning politeness strategies [Στάσεις απέναντι στη Νέα Ελληνική ως ξένη γλώσσα και εκμάθηση των στρατηγικών ευγένειας]. In Thanassis Agathos et al. (eds.), 2nd International Conference on Teaching Modern Greek as a Foreign Language. Selected Papers. Conference paper, 2007
+- 2nd International Conference on Teaching Modern Greek as a Foreign Language. Selected Papers. Edited proceedings, 2007
+- The present tense in narratives of contemporary Greek songs [Ο ενεστώτας στις αφηγήσεις των σύγχρονων ελληνικών τραγουδιών]. Μελέτες για την Ελληνική Γλώσσα. Article, 2005
+- The infinitive in the diachrony of Greek [Το απαρέμφατο στον άξονα της διαχρονίας της Ελληνικής]. In Georgia Katsimali et al. (eds.), Proceedings of the 6th International Conference on Greek Linguistics, ICGL 6. CD-Rom edition (also available on-line). University of Crete. Conference paper, 2005
+- Tense and epistemic modality. The course of grammaticalization: The case of 'tha prepi', 'tha eprepe' [Χρόνος και επιστημική τροπικότητα: Η πορεία της γραμματικοποίησης: Η περίπτωση των 'θα πρέπει', 'θα έπρεπε']. Proceedings of the 2nd Athens Postgraduate Conference on Linguistics, APC Working Papers in Linguistics 2. National and Kapodistrian University of Athens. Conference paper, 2005
+- Proceedings of the 2nd Athens Postgraduate Conference on Linguistics, APC Working Papers in Linguistics 2. Dedicated to Prof. Dimitra Theophanopoulou-Kontou. Edited proceedings, 2005
+- Grammar for Students of Greek as a Second/ Foreign Language. Nouns, Adjectives, Pronouns: Morphology. [Υπόθεση Γλώσσα]. Center for Intercultural Education. Teaching grammar, 2005
+- Grammar for Students of Greek as a Second/ Foreign Language. Noun Phrase: Articles and Cases. [Υπόθεση Γλώσσα]. Center for Intercultural Education. Teaching grammar, 2005
+- Causativity alternations: Diachronic and synchronic tendencies in Greek and French [Μεταβατικές εναλλαγές: διαχρονικές και συγχρονικές τάσεις στην Ελληνική και τη Γαλλική] ΜΕΓ 24. Μελέτες για την Ελληνική Γλώσσα. Article, 2005
+- Causativity alternations in Greek and changes in transitivity [Μεταβιβαστικές εναλλαγές στην Ελληνική και αλλαγές στη μεταβατικότητα]. In Georgia Katsimali et al. (eds.), Proceedings of the 6th International Conference on Greek Linguistics, ICGL 6. CD-Rom edition (also available on-line). University of Crete. Conference paper, 2005
+- Causative alternations: synchronic and diachronic tendencies. Studies in Greek Language. Article, 2004
+- Structures with “ime + participle / être + participle” and grammaticalization [Δομές με «είμαι + μετοχή / être + participle» και γραμματικοποίηση]. Proceedings of the 1st Athens Postgraduate Conference on Linguistics, APC Working Papers in Linguistics 1. National and Kapodistrian University of Athens. Conference paper, 2003
+- Proceedings of the 1st Athens Postgraduate Conference on Linguistics, APC Working Papers in Linguistics 1. Edited proceedings, 2003
+- Review of Loanwords in Turkish, ed. by Anthony Grant. REPLICA: Journal of Contact-Induced Linguistic Change. Review
+- Review of Kristian A. Rusten, Referential null subjects in Early English (Oxford Studies in Diachronic and Historical Linguistics). Oxford: Oxford University Press, 2019. Pp. 272. ISBN: 9780198808237. English Language & Linguistics. Review
+- Non-canonical case marking, Voice, and Case theory: Evidence from the diachrony of Greek. In Leonid Kulikov & Seppo Kittilä (eds.), Diachronic Typology of Voice and Valency-changing Categories. Chapter
+- Directionality of changes in the system of Voice and the role of Tense-Aspect in (Proto-)Indo-European: Evidence from Greek and Vedic. In Eugenio R. Lujan, Jóhanna Barðdal and Spike Gildea (eds.), Reconstructing Syntax. Chapter
